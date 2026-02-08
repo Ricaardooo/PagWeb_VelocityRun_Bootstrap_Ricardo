@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <title>Velocity Run</title>
+</head>
+
+
+
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Velocity Run</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-white text-decoration-none" aria-current="page" href="#Running">Running</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#Entrenamiento">Entrenamiento</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#Lifestyle">Lifestyle</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#EdicionEspecial">Edición Especial</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+    <main>
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+
+
+
+            <div class="carousel-inner">
+
+
+                <div class="carousel-item active">
+                    <img src="img/air_force_one.jpg" class="d-block w-100" alt="Air Force 1">
+                    <div class="carousel-caption text-start bg-dark bg-opacity-50 p-2 p-md-4 rounded">
+                        <h1 class="fw-bold fs-4 fs-md-2">Air Force 1</h1>
+                        <p class="lead mb-2">El clásico que nunca pasa de moda</p>
+                        <h3 class="text-warning fw-bold mb-3">L2,200 HNL</h3>
+                        <a href="#Lifestyle" class="btn btn-warning btn-sm btn-md-lg fw-bold">Comprar ahora</a>
+                    </div>
+                </div>
+
+
+                
+                <div class="carousel-item">
+                    <img src="img/fila_kr5.jpg" class="d-block w-100" alt="Fila kr5">
+                    <div class="carousel-caption text-start bg-dark bg-opacity-50 p-2 p-md-4 rounded">
+                        <h1 class="fw-bold fs-4 fs-md-2">Fila kr5</h1>
+                        <p class="lead mb-2">Corre como los campeones</p>
+                        <h3 class="text-warning fw-bold mb-3">L1,099 HNL</h3>
+                        <a href="#Running" class="btn btn-warning btn-sm btn-md-lg fw-bold">Comprar ahora</a>
+                    </div>
+                </div>
+
+
+
+
+                <div class="carousel-item">
+                    <img src="img/nike_mind001.jpg" class="d-block w-100" alt="Nike mind 001">
+                    <div class="carousel-caption text-start bg-dark bg-opacity-50 p-2 p-md-4 rounded">
+                        <h1 class="fw-bold fs-4 fs-md-2">Nike mind 001</h1>
+                        <p class="lead mb-2">Tecnología que impulsa tu siguiente récord</p>
+                        <h3 class="text-warning fw-bold mb-3">L2,400 HNL</h3>
+                        <a href="#Entrenamiento" class="btn btn-warning btn-sm btn-md-lg fw-bold">Comprar ahora</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+
+
+        <!--Tarjetas para los productos-->
+
+        <!--Seccion de Running-->
+
+        <section id="Running" class="py-5">
+            <div class="container">
+        
+                <h2 class="text-center fw-bold mb-4">Running</h2>
+        
+                <div class="row g-4">
+        
+                    <!--Tarjeta 1 running-->
+        
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/kr5fila.jpg" class="card-img-top" alt="Fila-kr5">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Fila Kr5</h5>
+                                <p class="text-warning fw-bold">L1,099 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--Tarjeta 2 running-->
+
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                        <img src="img/Nike Air Zoom Pegasus 40.jpg" class="card-img-top" alt="Nike-Air-Zoom-Pegasus-40">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Nike Air Zoom Pegasus 40</h5>
+                            <p class="text-warning fw-bold">L3,426 HNL</p>
+                            <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--Tarjeta 3 running-->
+
+
+    <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm">
+            <img src="img/Adidas Ultraboost 22.png" class="card-img-top" alt="Adidas-Ultraboost-22">
+            <div class="card-body text-center">
+                <h5 class="card-title fw-bold">Adidas Ultraboost 22</h5>
+                <p class="text-warning fw-bold">L4,743 HNL</p>
+                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+            </div>
+        </div>
+    </div>
+
+
+                <!--Tarjeta 4 running-->
+
+
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Puma Electrify Nitro 4.jpg" class="card-img-top" alt="Puma-Electrify-Nitro-4">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Puma Electrify Nitro 4</h5>
+                                <p class="text-warning fw-bold">L3,162 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                <!--Tarjeta 5 running-->
+                
+                
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/Under Armour Charged Pursuit 4.jpg" class="card-img-top" alt="Under-Armour-Charged-Pursuit-4">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Under Armour Charged Pursuit 4</h5>
+                            <p class="text-warning fw-bold">L2,899 HNL</p>
+                            <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!--Tarjeta 6 running-->
+                
+                
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/Asics GEL-Nimbus 26.jpg" class="card-img-top" alt="Asics-GEL-Nimbus-26">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Asics GEL-Nimbus 26</h5>
+                            <p class="text-warning fw-bold">L4,216 HNL</p>
+                            <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!--Tarjeta 7 running-->
+                
+                
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/New Balance 574..jpg" class="card-img-top" alt="New-Balance-1080-V14">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">New Balance 1080 V14</h5>
+                            <p class="text-warning fw-bold">L3,953 HNL</p>
+                            <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!--Tarjeta 8 running-->
+                
+                
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/Nike Air Zoom Alphafly Next2.jpg" class="card-img-top" alt="Nike-Alphafly-Next-2">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Nike Alphafly Next 2</h5>
+                            <p class="text-warning fw-bold">L6,588 HNL</p>
+                            <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <!--Tarjeta 9 running-->
+                
+                
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/Saucony Endorphin Speed 3..jpeg" class="card-img-top" alt="Saucony-Endorphin-Speed-3">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Saucony Endorphin Speed 3</h5>
+                            <p class="text-warning fw-bold">L4,743 HNL</p>
+                            <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <!--Tarjeta 10 running-->
+                
+                
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/Hoka Clifton 10...jpg" class="card-img-top" alt="Hoka-Clifton-10">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Hoka Clifton 10</h5>
+                            <p class="text-warning fw-bold">L3,275 HNL</p>
+                            <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                        </div>
+                    </div>
+                </div>
+
+        
+                </div><!--row final-->
+        
+            </div><!--container final-->
+        </section> <!--Section de runnung final-->
+
+
+
+
+        <!-- Seccioon de Entrenamiento -->
+        
+        <section id="Entrenamiento" class="py-5 bg-light">
+            <div class="container">
+        
+                <h2 class="text-center fw-bold mb-4">Entrenamiento</h2>
+        
+                <div class="row g-4">
+        
+                    <!-- Tarjeta 1 entrenamiento -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/mindddddddd001.png" class="card-img-top" alt="Nike-Mind-001">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Nike Mind 001</h5>
+                                <p class="text-warning fw-bold">L2,400 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <!-- Tarjeta 2 entrenamiento -->
+        
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Nike Metcon9.png" class="card-img-top" alt="Nike-Metcon-9">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Nike Metcon 9</h5>
+                                <p class="text-warning fw-bold">L3,689 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Tarjeta 3 entrenamiento -->
+                    
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Adidas Ultraboost Training.jpg" class="card-img-top" alt="Adidas-Ultraboost-Training">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Adidas Ultraboost Training</h5>
+                                <p class="text-warning fw-bold">L3,394 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Tarjeta 4 entrenamiento -->
+                    
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Puma Fuse Nitro.jpg" class="card-img-top" alt="Puma-Fuse-Nitro">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Puma Fuse Nitro</h5>
+                                <p class="text-warning fw-bold">L3,162 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Tarjeta 5 entrenamiento -->
+                    
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Reebok Nano X3.jpg" class="card-img-top" alt="Reebok-Nano-X3">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Reebok Nano X3</h5>
+                                <p class="text-warning fw-bold">L3,953 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Tarjeta 6 entrenamiento -->
+                    
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Nike Free TR 8.jpg" class="card-img-top" alt="Nike-Free-TR-8">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Nike Free TR 8</h5>
+                                <p class="text-warning fw-bold">L2,899 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Tarjeta 7 entrenamiento -->
+                    
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Adidas AdiPower Weightlifting II.jpg" class="card-img-top" alt="AdidasAdiPowerWeightliftingII">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Adidas AdiPower Weightlifting II</h5>
+                                <p class="text-warning fw-bold">L4,480 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Tarjeta 8 entrenamiento -->
+                    
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Reebok Legacy LifterII.jpg" class="card-img-top" alt="ReebokLegacyLifterII">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Reebok Legacy Lifter II</h5>
+                                <p class="text-warning fw-bold">L4,216 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                    <!-- Tarjeta 9 entrenamiento -->
+                    
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/New Balance MinimusTR..jpg" class="card-img-top" alt="NewBalanceMinimusTR">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">New Balance Minimus TR</h5>
+                                <p class="text-warning fw-bold">L3,028 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                    <!-- Tarjeta 10 entrenamiento -->
+                    
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Puma Zone XT.jpeg" class="card-img-top" alt="PumaZoneXT">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Puma Zone XT</h5>
+                                <p class="text-warning fw-bold">L2,635 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+                </div><!--row final de entrenamiento-->
+            </div> <!--Container final de entrenamiento-->
+        </section> <!--Seccion final de entrenamiento-->
+
+
+
+
+
+                <!-- Seccioon de Lifestyle -->
+                
+                <section id="Lifestyle" class="py-5 bg-light">
+                    <div class="container">
+                
+                        <h2 class="text-center fw-bold mb-4">Lifestyle</h2>
+                
+                        <div class="row g-4">
+
+
+                    <!-- Tarjeta 1 Lifestyle -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/FORCEONEEE111.jpg" class="card-img-top" alt="AirForce1">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Air Force 1</h5>
+                                <p class="text-warning fw-bold">L2,200 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Tarjeta 2 Lifestyle -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Adidas Superstar.jpeg" class="card-img-top" alt="AdidasSuperstar">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Adidas Superstar</h5>
+                                <p class="text-warning fw-bold">L2,238 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Tarjeta 3 Lifestyle -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Nike Air Force 1 ’07.jpeg" class="card-img-top" alt="Nike-Air-Force-1-’07">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Nike Air Force 1 ’07</h5>
+                                <p class="text-warning fw-bold">L2,635 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                    <!-- Tarjeta 4 Lifestyle -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Puma Suede Classic.jpg" class="card-img-top" alt="Puma-Suede-Classic">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Puma Suede Classic</h5>
+                                <p class="text-warning fw-bold">L1,976 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Tarjeta 5 Lifestyle -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Reebok Classic Leather.jpg" class="card-img-top" alt="Reebok-Classic-Leather">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Reebok Classic Leather</h5>
+                                <p class="text-warning fw-bold">L2,108 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                    <!-- Tarjeta 6 Lifestyle -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Nike Dunk Low..jpeg" class="card-img-top" alt="Nike-Dunk-Low">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Nike Dunk Low</h5>
+                                <p class="text-warning fw-bold">L2,899 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                    <!-- Tarjeta 7 Lifestyle -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Adidas Stan Smith.jpg" class="card-img-top" alt="Adidas-Stan-Smith">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Adidas Stan Smith</h5>
+                                <p class="text-warning fw-bold">L2,372 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Tarjeta 8 Lifestyle -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Puma RS-X³.jpg" class="card-img-top" alt="Puma-RS-X">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Puma RS-X</h5>
+                                <p class="text-warning fw-bold">L2,999 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                    <!-- Tarjeta 9 Lifestyle -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Converse Chuck Taylor All Star.jpg" class="card-img-top" alt="Converse-Chuck-Taylor-All-Star">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Converse Chuck Taylor All Star</h5>
+                                <p class="text-warning fw-bold">L1,581 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Tarjeta 10 Lifestyle -->
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/Vans Old Skool.png" class="card-img-top" alt="Vans-Old-Skool">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Vans Old Skool</h5>
+                                <p class="text-warning fw-bold">L1,713 HNL</p>
+                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+                </div><!--row final de Lifestyle-->
+            </div> <!--Container final de Lifestyle-->
+        </section> <!--Seccion final de Lifestyle-->
+
+
+
+
+
+
+
+
+                        <!-- Seccioon de Lifestyle -->
+                        
+                        <section id="EdicionEspecial" class="py-5 bg-light">
+                            <div class="container">
+                        
+                                <h2 class="text-center fw-bold mb-4">Edición Especial</h2>
+                        
+                                <div class="row g-4">
+                        
+                        
+                                    <!-- Tarjeta 1 Edición Especial -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card h-100 shadow-sm">
+                                            <img src="img/Nike Air Jordan1 Retro.jpg" class="card-img-top" alt="Nike-Air-Jordan-1-Retro">
+                                            <div class="card-body text-center">
+                                                <h5 class="card-title fw-bold">Nike Air Jordan 1 Retro</h5>
+                                                <p class="text-warning fw-bold">L4,480 HNL</p>
+                                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+                                    <!-- Tarjeta 2 Edición Especial -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card h-100 shadow-sm">
+                                            <img src="img/Nike Dunk Low.jpg" class="card-img-top" alt="Nike-SB-Dunk-Low">
+                                            <div class="card-body text-center">
+                                                <h5 class="card-title fw-bold">Nike SB Dunk Low</h5>
+                                                <p class="text-warning fw-bold">L3,950 HNL</p>
+                                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <!-- Tarjeta 3 Edición Especial -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card h-100 shadow-sm">
+                                            <img src="img/Adidas Yeezy Boost350 V2.jpg" class="card-img-top" alt="Adidas-Yeezy-Boost">
+                                            <div class="card-body text-center">
+                                                <h5 class="card-title fw-bold">Adidas Yeezy Boost</h5>
+                                                <p class="text-warning fw-bold">L5,797 HNL</p>
+                                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+                                    <!-- Tarjeta 4 Edición Especial -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card h-100 shadow-sm">
+                                            <img src="img/Puma x Upcycled Collection.jpg" class="card-img-top" alt="PumaxUpcycled">
+                                            <div class="card-body text-center">
+                                                <h5 class="card-title fw-bold">Puma x Upcycled</h5>
+                                                <p class="text-warning fw-bold">L3,200 HNL</p>
+                                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+                                    <!-- Tarjeta 5 Edición Especial -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card h-100 shadow-sm">
+                                            <img src="img/Nike Air Max 97.png" class="card-img-top" alt="Nike-Air-Max-97-“Especial”">
+                                            <div class="card-body text-center">
+                                                <h5 class="card-title fw-bold">Nike Air Max 97 “Especial”</h5>
+                                                <p class="text-warning fw-bold">L5,270 HNL</p>
+                                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+
+
+                                    <!-- Tarjeta 6 Edición Especial -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card h-100 shadow-sm">
+                                            <img src="img/Adidas NMD R1.jpg" class="card-img-top" alt="Adidas-NMD-R1-Primeblue">
+                                            <div class="card-body text-center">
+                                                <h5 class="card-title fw-bold">Adidas NMD R1 Primeblue</h5>
+                                                <p class="text-warning fw-bold">L3,689 HNL</p>
+                                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+                                    <!-- Tarjeta 7 Edición Especial -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card h-100 shadow-sm">
+                                            <img src="img/Reebok Classic Leather.jpg" class="card-img-top" alt="Reebok-Classic-Reissue">
+                                            <div class="card-body text-center">
+                                                <h5 class="card-title fw-bold">Reebok Classic Reissue</h5>
+                                                <p class="text-warning fw-bold">L3,425 HNL</p>
+                                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+                                    <!-- Tarjeta 8 Edición Especial -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card h-100 shadow-sm">
+                                            <img src="img/New Balance 990v5.jpeg" class="card-img-top" alt="New-Balance-990v5-Special">
+                                            <div class="card-body text-center">
+                                                <h5 class="card-title fw-bold">New Balance 990v5 Special</h5>
+                                                <p class="text-warning fw-bold">L4,871 HNL</p>
+                                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+                                    <!-- Tarjeta 9 Edición Especial -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card h-100 shadow-sm">
+                                            <img src="img/Nike Air VaporMax.jpg" class="card-img-top" alt="Nike-Air-VaporMax">
+                                            <div class="card-body text-center">
+                                                <h5 class="card-title fw-bold">Nike Air VaporMax</h5>
+                                                <p class="text-warning fw-bold">L5,774 HNL</p>
+                                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+
+                                    <!-- Tarjeta 10 Edición Especial -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card h-100 shadow-sm">
+                                            <img src="img/Adidas UltraBoost.jpg" class="card-img-top" alt="Adidas-UltraBoost-DNA-Anniversary">
+                                            <div class="card-body text-center">
+                                                <h5 class="card-title fw-bold">Adidas UltraBoost DNA Anniversary</h5>
+                                                <p class="text-warning fw-bold">L5,400 HNL</p>
+                                                <a href="#" class="btn btn-dark w-100">Añadir al carrito</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div><!--row final de Edicion Especial-->
+                            </div> <!--Container final de Edicion Especial-->
+                        </section> <!--Seccion final de Edicion Especial-->
+
+
+
+
+<!--4. Testimoniood del corredor y  la imagen -->
+
+<section class="py-5 text-white" style="background: url('img/atletaaaasollll.jpg') center/cover no-repeat;">
+    <div class="container">
+        <div class="row align-items-center bg-dark bg-opacity-75 p-4 rounded">
+
+            <!-- Imagen de Camila -->
+            <div class="col-12 col-md-6 text-center mb-4 mb-md-0">
+                <img src="img/Atletacorriendo.jpg" 
+                     class="img-fluid rounded shadow" 
+                     alt="Camila Torres corriendo">
+            </div>
+
+            <!-- testimonio camila-->
+            <div class="col-12 col-md-6">
+                <h2 class="fw-bold">Camila Torres</h2>
+                <h5 class="text-warning mb-3">Campeona Olímpica 800m</h5>
+
+                <p class="lead fst-italic">
+                    “Desde que uso las Velocity X-Pro, siento que vuelo en cada zancada.
+                    Comodidad, ligereza y potencia en un solo paso.”
+                </p>
+
+                <a href="#EdicionEspecial" class="btn btn-warning fw-bold mt-3">
+                    Descubre la Edición Especial Velocity X-Pro
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!--5. seccion de comunidad-->
+
+<section class="bg-dark text-white text-center py-5">
+    <div class="container">
+        <h3 class="fw-bold">
+            Únete a los más de 10,000 corredores que confían en Velocity.
+        </h3>
+        <a href="#" class="btn btn-warning mt-3">
+            Descubre nuestra comunidad
+        </a>
+    </div>
+</section>
+
+
+<!--Redes-->
+
+<footer class="bg-black text-white py-5">
+    <div class="container">
+        <div class="row">
+
+            <!-- newsletter -->
+            <div class="col-md-6 mb-4">
+                <h5 class="fw-bold">Velocity Run</h5>
+                <p>Recibe lanzamientos exclusivos y promociones de primera línea.</p>
+
+                <form class="d-flex">
+                    <input type="email" class="form-control me-2" placeholder="Tu correo electrónico">
+                    <button class="btn btn-warning">Suscribirse</button>
+                </form>
+            </div>
+
+            <!-- Redes Sociales -->
+            <div class="col-md-6">
+                <h5 class="fw-bold">Síguenos</h5>
+
+                <div class="d-flex gap-3 mt-3">
+
+
+                    <a href="#" class="btn btn-outline-light">
+                        <i class="bi bi-instagram me-2"></i> Instagram</a>
+
+
+                    <a href="#" class="btn btn-outline-light">
+                        <i class="bi bi-tiktok me-2"></i> TikTok</a>
+
+
+
+                    <a href="#" class="btn btn-outline-light">
+                        <i class="bi bi-youtube me-2"></i> YouTube</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+</main> <!--MAIN FINAL-->
+
+</body>
+
+</html>
